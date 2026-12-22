@@ -2,6 +2,8 @@
 
 # NXTL eSIM MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nxtlsim-nxtl-esim-mcp-3e0e10f4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nxtlsim-nxtl-esim-mcp-3e0e10f4)
+
 The official remote [Model Context Protocol](https://modelcontextprotocol.io) server of [NXTL](https://nxtlsim.com), a reusable pay-as-you-go travel eSIM for 180+ countries on 460+ partner networks.
 
 Ask your AI assistant what mobile data costs at your destination, how much a trip needs, whether your phone supports eSIM, or why your NXTL balance changed.
