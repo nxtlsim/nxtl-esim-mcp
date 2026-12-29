@@ -67,6 +67,10 @@ When the client opens your browser, sign in to NXTL, tick what the assistant may
 - "Is my NXTL eSIM connected right now, and which network is it on?"
 - "Prepare a €20 top-up for my NXTL account."
 
+## NXTL eSIM in Telegram
+
+Buy a travel data eSIM for 180+ countries, top up, check usage and manage your eSIMs with [@NXTLeSIMBot](https://t.me/NXTLeSIMBot). [How to use NXTL in Telegram](https://nxtlsim.com/help/use-nxtl-in-telegram/).
+
 ## Support
 
 Questions or problems: [nxtlsim.com/help/contact-support](https://nxtlsim.com/help/contact-support/) or open an issue in this repository.
