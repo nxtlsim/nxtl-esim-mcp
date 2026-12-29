@@ -48,6 +48,7 @@ See [docs/tools.md](docs/tools.md) for the full tool list.
   ```
   claude mcp add --transport http nxtl https://nxtlsim.com/wp-json/nxtl-ai/v1/mcp
   ```
+- **Agent skill & Claude Code plugin:** [`nxtlsim/nxtl-esim-skill`](https://github.com/nxtlsim/nxtl-esim-skill) (`SKILL.md` + `.mcp.json`).
 - **Cursor, VS Code, Windsurf, Cline and others:** see [docs/clients.md](docs/clients.md).
 
 When the client opens your browser, sign in to NXTL, tick what the assistant may see, and approve.
@@ -69,7 +70,7 @@ When the client opens your browser, sign in to NXTL, tick what the assistant may
 
 ## NXTL eSIM in Telegram
 
-Buy a travel data eSIM for 180+ countries, top up, check usage and manage your eSIMs with [@NXTLeSIMBot](https://t.me/NXTLeSIMBot). [How to use NXTL in Telegram](https://nxtlsim.com/help/use-nxtl-in-telegram/).
+Buy a travel data eSIM for 180+ countries, top up, check usage and manage your eSIMs with [@NXTLeSIMBot](https://t.me/NXTLeSIMBot). [How to use NXTL in Telegram](https://nxtlsim.com/help/use-nxtl-in-telegram/) · [Telegram bot docs](https://github.com/nxtlsim/nxtl-telegram-bot).
 
 ## Support
 
